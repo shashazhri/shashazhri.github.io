@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="NUR FARISHA ERYNA BINTI CHE AHMAD ZAHARI">
+<title>Family | Nur Farisha Eryna - IMD318</title>
+<!-- Tab icon (favicon): a pink rose -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap">
+<!-- All styling lives in one external stylesheet -->
+<link rel="stylesheet" href="css/style.css?v=7">
+<!-- Apply saved dark mode and text size before the page paints -->
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}var z=localStorage.getItem("textSize");if(z){document.documentElement.style.fontSize=z+"%";}}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Utility bar: owner label and text size buttons for accessibility (script in js/main.js) -->
+<div class="utilbar"><p class="util-label">Nur Farisha Eryna &middot; Personal Portfolio</p><div class="text-size" role="group" aria-label="Text size"><span class="ts-label" aria-hidden="true">Text size</span><button type="button" data-size="down" aria-label="Smaller text" title="Smaller text">A&minus;</button><button type="button" data-size="reset" aria-label="Normal text size" title="Normal text size">A</button><button type="button" data-size="up" aria-label="Bigger text" title="Bigger text">A+</button></div></div>
+<!-- Site header: brand name and main navigation (same on every page) -->
+<header>
+<p class="brand">Shasha&rsquo;s Personal Website</p>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="family.html" aria-current="page">Family</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="sitemap.html">Site Map</a></li></ul></nav>
+</header>
+<!-- Moving ticker strip: two identical copies scroll left in a loop (CSS animation) -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>NUR FARISHA ERYNA &#10047; INFORMATION MANAGEMENT STUDENT &#10047; UiTM SEGAMAT &#10047; JSI1105C &#10047; IMD318 PERSONAL WEBSITE &#10047; </span><span>NUR FARISHA ERYNA &#10047; INFORMATION MANAGEMENT STUDENT &#10047; UiTM SEGAMAT &#10047; JSI1105C &#10047; IMD318 PERSONAL WEBSITE &#10047; </span></div></div>
+<!-- Main content: the part that changes on each page -->
+<main id="main">
+<aside class="fam-song" aria-label="Background song player">
+<p class="fam-song-title">Now playing: <em>Honeybee</em></p>
+<iframe src="https://open.spotify.com/embed/track/4kX7xkopoXZCfE1D6fNwl2" title="honeybee by Olivia Rodrigo (Spotify player)" width="100%" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+</aside>
+
+<h1>Family</h1>
+<!-- Featured group photo, then four portrait photos in a tidy row. Each picture opens full size. -->
+<figure class="fam-feature"><a href="images/family1.jpg"><img src="images/family1-wide.jpg?v=3" alt="Six people standing together on a terrace at night, with purple lights behind them" loading="lazy"></a><figcaption>Family night out</figcaption></figure>
+<div class="grid family-grid">
+<figure><a href="images/family2.jpg"><img src="images/family2-thumb.jpg" alt="Two people on a running track in front of mountains, one holding a bouquet and wearing a graduation gown" loading="lazy"></a><figcaption>Graduation day</figcaption></figure>
+<figure><a href="images/family3.jpg"><img src="images/family3-thumb.jpg" alt="Two people posing together in front of a shop with glass doors" loading="lazy"></a><figcaption>Family day out</figcaption></figure>
+<figure><a href="images/family4.jpg"><img src="images/family4-thumb.jpg" alt="Two women posing together outside a shop" loading="lazy"></a><figcaption>Family day out</figcaption></figure>
+<figure><a href="images/family5.jpg"><img src="images/family5-thumb.jpg" alt="Family in smart clothes at my brother's graduation, posing in front of a flower wall" loading="lazy"></a><figcaption>Family at my brother&rsquo;s graduation</figcaption></figure>
+</div>
+<!-- Closing panel: a personal note and one short quote -->
+<section class="fam-panel">
+<p class="fam-heart" aria-hidden="true">&#9829;</p>
+<!-- Envelope: press the heart seal to open the flap and pull out the letter (script in js/main.js) -->
+<div class="envelope" id="envelope">
+<div class="env"><span class="env-pocket" aria-hidden="true"></span><span class="env-flap" aria-hidden="true"></span><button type="button" class="env-seal" aria-controls="letter" aria-expanded="false"><span aria-hidden="true">&#9829;</span> Open</button></div>
+<p class="env-hint">A letter for my family &#8212; tap the seal</p>
+<div class="letter" id="letter">
+<p class="letter-to">To my dearest family,</p>
+<blockquote class="fam-quote"><p>In every chapter of my life, wherever I go and whatever I do, a part of you goes with me. Your love has always been my comfort, your support my strength, and your presence my greatest blessing.</p><p>If there&rsquo;s one thing I will always be thankful for, it&rsquo;s having all of you to call home.</p></blockquote>
+<p class="letter-from">With love, Shasha &#9829;</p>
+<button type="button" class="letter-fold">Fold the letter</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer: ownership statement, contact, created/updated dates and accessibility options -->
+<footer>
+<p>Created and owned by <strong>Nur Farisha Eryna</strong> (2024267978). IMD318 Individual Project.</p>
+<p>&copy; 2026 Nur Farisha Eryna Binti Che Ahmad Zahari. All rights reserved. Content, photos and design on this website may not be copied or reused without permission.</p>
+<p>Contact: <a href="mailto:2024267978@student.uitm.edu.my">2024267978@student.uitm.edu.my</a> | Created: 30 November 2026 | Last updated: <span id="updated"></span></p>
+<p><a href="?text=1" id="textonly">Text-only view</a> &middot; <a href="#main">Back to top</a></p>
+<p>Accessibility tools: <a href="https://www.nvaccess.org/" target="_blank" rel="noopener">NVDA screen reader</a> | <a href="https://get.adobe.com/reader/" target="_blank" rel="noopener">Adobe Acrobat Reader</a> | <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">W3C accessibility guide</a></p>
+</footer>
+<!-- Shared script: clock, greeting, welcome notice, text-only mode -->
+<script src="js/main.js?v=6"></script>
+
+</body>
+</html>

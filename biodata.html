@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="NUR FARISHA ERYNA BINTI CHE AHMAD ZAHARI">
+<title>Biodata | Nur Farisha Eryna - IMD318</title>
+<!-- Tab icon (favicon): a pink rose -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap">
+<!-- All styling lives in one external stylesheet -->
+<link rel="stylesheet" href="css/style.css?v=7">
+<!-- Apply saved dark mode and text size before the page paints -->
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}var z=localStorage.getItem("textSize");if(z){document.documentElement.style.fontSize=z+"%";}}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Utility bar: owner label and text size buttons for accessibility (script in js/main.js) -->
+<div class="utilbar"><p class="util-label">Nur Farisha Eryna &middot; Personal Portfolio</p><div class="text-size" role="group" aria-label="Text size"><span class="ts-label" aria-hidden="true">Text size</span><button type="button" data-size="down" aria-label="Smaller text" title="Smaller text">A&minus;</button><button type="button" data-size="reset" aria-label="Normal text size" title="Normal text size">A</button><button type="button" data-size="up" aria-label="Bigger text" title="Bigger text">A+</button></div></div>
+<!-- Site header: brand name and main navigation (same on every page) -->
+<header>
+<p class="brand">Shasha&rsquo;s Personal Website</p>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="biodata.html" aria-current="page">Biodata</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="family.html">Family</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="sitemap.html">Site Map</a></li></ul></nav>
+</header>
+<!-- Moving ticker strip: two identical copies scroll left in a loop (CSS animation) -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>NUR FARISHA ERYNA &#10047; INFORMATION MANAGEMENT STUDENT &#10047; UiTM SEGAMAT &#10047; JSI1105C &#10047; IMD318 PERSONAL WEBSITE &#10047; </span><span>NUR FARISHA ERYNA &#10047; INFORMATION MANAGEMENT STUDENT &#10047; UiTM SEGAMAT &#10047; JSI1105C &#10047; IMD318 PERSONAL WEBSITE &#10047; </span></div></div>
+<!-- Main content: the part that changes on each page -->
+<main id="main">
+
+<h1>Biodata</h1>
+<!-- Short profile intro -->
+<p class="lead">A short profile of who I am.</p>
+<!-- Portrait on the left, profile table on the right (stacks on phones) -->
+<div class="bio-top">
+<div class="bio-left">
+<!-- Photo: my portrait, stored in images/biodata-photo.jpg -->
+<figure class="bio-photo"><img src="images/biodata-photo.jpg" alt="Portrait of Nur Farisha Eryna" width="450" height="600"><figcaption>Nur Farisha Eryna</figcaption></figure>
+</div>
+<!-- Table with caption, header row and body rows -->
+<table>
+<caption>Personal profile</caption>
+<thead><tr><th scope="col" colspan="2">Details</th><th scope="col">Notes</th></tr></thead>
+<tbody>
+<tr><th scope="row" rowspan="3">Identity</th><td>Full name</td><td>Nur Farisha Eryna Binti Che Ahmad Zahari</td></tr>
+<tr><td>UiTM ID</td><td>2024267978</td></tr>
+<tr><td>Date of birth</td><td>10 August 2006</td></tr>
+<tr><th scope="row" rowspan="2">Contact</th><td>Email</td><td><a href="mailto:2024267978@student.uitm.edu.my">2024267978@student.uitm.edu.my</a></td></tr>
+<tr><td>Phone</td><td>+60 13-943 0608</td></tr>
+<tr><th scope="row">Programme</th><td colspan="2">Diploma in Information Management (IM110)</td></tr>
+</tbody>
+<tfoot><tr><td colspan="3"><small>Last verified: November 2026</small></td></tr></tfoot>
+</table>
+</div>
+<h2>Hobbies</h2>
+<ul class="stars hobby-chips"><li>Swimming</li><li>Journalling</li><li>Travelling</li><li>Collecting perfumes</li></ul>
+<!-- Travel photos -->
+<div class="hobby-grid">
+<figure><img src="images/hobby-waterfall.jpg" alt="Me standing by a small waterfall in the forest" width="450" height="600" loading="lazy"><figcaption>Travelling: chasing waterfalls</figcaption></figure>
+<figure><img src="images/hobby-paris.jpg" alt="Me in front of the lit-up Eiffel Tower at night" width="450" height="600" loading="lazy"><figcaption>Travelling: Paris at night</figcaption></figure>
+</div>
+<!-- Reveal button: the perfume photos stay hidden until it is pressed (script in js/main.js) -->
+<p class="reveal-wrap" hidden><button type="button" id="revealbtn" aria-expanded="false">Show my perfume collection</button></p>
+<!-- Perfume photos: revealed by the button above -->
+<div class="hobby-grid hobby-perfume" id="perfumegrid">
+<figure><img src="images/hobby-perfume1.jpg" alt="Five perfume bottles arranged on a table" width="450" height="600" loading="lazy"><figcaption>Perfume collection</figcaption></figure>
+<figure><img src="images/hobby-perfume2.jpg" alt="Three perfume bottles: Coco Mademoiselle, L'Amour and Miss Dior" width="450" height="600" loading="lazy"><figcaption>More favourites</figcaption></figure>
+<p class="perfume-note">Fun fact: perfume is mostly ethanol (C<sub>2</sub>H<sub>5</sub>OH) mixed with fragrance oils.</p>
+</div>
+<h2>Strengths</h2>
+<!-- Strengths: ordered list styled as numbered cards -->
+<ol class="strength-grid">
+<li><h3>Fast learner</h3><p>I pick up new things quickly, for example building 2 systems during my internship at ILKKMJB.</p></li>
+<li><h3>Organised</h3><p>I like to arrange and record things, and journalling has become a habit.</p></li>
+<li><h3>Detail-oriented</h3><p>I am careful with my work, which suits the field of Information Management.</p></li>
+<li><h3>Adaptable</h3><p>I adjust quickly to new places and environments, from travelling to my internship.</p></li>
+</ol>
+</main>
+<!-- Footer: ownership statement, contact, created/updated dates and accessibility options -->
+<footer>
+<p>Created and owned by <strong>Nur Farisha Eryna</strong> (2024267978). IMD318 Individual Project.</p>
+<p>&copy; 2026 Nur Farisha Eryna Binti Che Ahmad Zahari. All rights reserved. Content, photos and design on this website may not be copied or reused without permission.</p>
+<p>Contact: <a href="mailto:2024267978@student.uitm.edu.my">2024267978@student.uitm.edu.my</a> | Created: 30 November 2026 | Last updated: <span id="updated"></span></p>
+<p><a href="?text=1" id="textonly">Text-only view</a> &middot; <a href="#main">Back to top</a></p>
+<p>Accessibility tools: <a href="https://www.nvaccess.org/" target="_blank" rel="noopener">NVDA screen reader</a> | <a href="https://get.adobe.com/reader/" target="_blank" rel="noopener">Adobe Acrobat Reader</a> | <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">W3C accessibility guide</a></p>
+</footer>
+<!-- Shared script: clock, greeting, welcome notice, text-only mode -->
+<script src="js/main.js?v=6"></script>
+
+</body>
+</html>
