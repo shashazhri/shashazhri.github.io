@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="NUR FARISHA ERYNA BINTI CHE AHMAD ZAHARI">
+<title>Home | Nur Farisha Eryna - IMD318</title>
+<!-- Tab icon (favicon): a pink rose -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap">
+<!-- All styling lives in one external stylesheet -->
+<link rel="stylesheet" href="css/style.css?v=7">
+<!-- Loading screen shows once per visit: skip it if it was already seen in this tab -->
+<script>try{if(sessionStorage.getItem("loaderSeen")){document.documentElement.className+=" seen";}}catch(e){}</script>
+<!-- Apply saved dark mode and text size before the page paints -->
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}var z=localStorage.getItem("textSize");if(z){document.documentElement.style.fontSize=z+"%";}}catch(e){}</script>
+</head>
+<body>
+<!-- Loading screen (plays and lifts away by itself with CSS animations) -->
+<div class="loader" aria-hidden="true"><div class="loader-inner"><p class="loader-kicker">Welcome to the portfolio of</p><p class="loader-name"><span style="--i:0">N</span><span style="--i:1">u</span><span style="--i:2">r</span><span style="--i:3">&nbsp;</span><span style="--i:4">F</span><span style="--i:5">a</span><span style="--i:6">r</span><span style="--i:7">i</span><span style="--i:8">s</span><span style="--i:9">h</span><span style="--i:10">a</span><span style="--i:11">&nbsp;</span><span style="--i:12">E</span><span style="--i:13">r</span><span style="--i:14">y</span><span style="--i:15">n</span><span style="--i:16">a</span></p><span class="loader-line"></span><p class="loader-sub">Information Management &middot; UiTM Segamat</p></div></div>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Utility bar: owner label and text size buttons for accessibility (script in js/main.js) -->
+<div class="utilbar"><p class="util-label">Nur Farisha Eryna &middot; Personal Portfolio</p><div class="text-size" role="group" aria-label="Text size"><span class="ts-label" aria-hidden="true">Text size</span><button type="button" data-size="down" aria-label="Smaller text" title="Smaller text">A&minus;</button><button type="button" data-size="reset" aria-label="Normal text size" title="Normal text size">A</button><button type="button" data-size="up" aria-label="Bigger text" title="Bigger text">A+</button></div></div>
+<!-- Site header: brand name and main navigation (same on every page) -->
+<header>
+<p class="brand">Shasha&rsquo;s Personal Website</p>
+<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="family.html">Family</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="sitemap.html">Site Map</a></li></ul></nav>
+</header>
+<!-- Moving ticker strip: two identical copies scroll left in a loop (CSS animation) -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>NUR FARISHA ERYNA &#10047; INFORMATION MANAGEMENT STUDENT &#10047; UiTM SEGAMAT &#10047; JSI1105C &#10047; IMD318 PERSONAL WEBSITE &#10047; </span><span>NUR FARISHA ERYNA &#10047; INFORMATION MANAGEMENT STUDENT &#10047; UiTM SEGAMAT &#10047; JSI1105C &#10047; IMD318 PERSONAL WEBSITE &#10047; </span></div></div>
+<!-- Date, greeting and live clock (script in js/main.js) -->
+<div class="topbar"><p id="greeting"></p><p id="clock" class="clock" aria-label="Current time"></p></div>
+<!-- Main content: the part that changes on each page -->
+<main id="main">
+
+<section class="hero">
+<img src="images/profile-a.jpg" alt="Close-up portrait of Nur Farisha Eryna wearing a pink rose and a lace outfit" width="440" height="440" class="portrait">
+<div>
+<h1>Hello, I'm <em>Shasha</em></h1>
+<p class="lead">My full name is Nur Farisha Eryna Binti Che Ahmad Zahari, and I'm pursuing a Diploma in Information Management at <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat. <span class="pinkword">Welcome to my little corner of the web!</span></p>
+</div>
+</section>
+<section class="explore">
+<h2>Explore this site</h2>
+<p>Pick a card to open that page, or use the menu above. Jump to: <a href="#quote">Quote</a></p>
+<img src="images/map.svg" usemap="#sitemap" alt="Seven clickable cards: biodata, experience, education, family, gallery, contact and site map" width="724" height="322" class="plan">
+<!-- Image map: each clickable area links to one page. main.js rescales the coordinates when the picture shrinks on small screens -->
+<map name="sitemap">
+<area shape="rect" coords="0,0,168,150" href="biodata.html" alt="Biodata">
+<area shape="rect" coords="184,0,352,150" href="experience.html" alt="Experience">
+<area shape="rect" coords="368,0,536,150" href="education.html" alt="Education">
+<area shape="rect" coords="552,0,720,150" href="family.html" alt="Family">
+<area shape="rect" coords="0,166,229,316" href="gallery.html" alt="Gallery">
+<area shape="rect" coords="245,166,474,316" href="contact.html" alt="Contact">
+<area shape="rect" coords="490,166,720,316" href="sitemap.html" alt="Site Map">
+</map>
+<!-- Phones: the picture above is hidden and these larger cards take its place -->
+<ul class="cards"><li><a href="biodata.html"><strong>Biodata</strong><span>Who I am</span></a></li><li><a href="experience.html"><strong>Experience</strong><span>My internship</span></a></li><li><a href="education.html"><strong>Education</strong><span>Where I study</span></a></li><li><a href="family.html"><strong>Family</strong><span>My loved ones</span></a></li><li><a href="gallery.html"><strong>Gallery</strong><span>My photos</span></a></li><li><a href="contact.html"><strong>Contact</strong><span>Say hello</span></a></li><li><a href="sitemap.html"><strong>Site Map</strong><span>Find any page</span></a></li></ul>
+</section>
+<!-- Skills and quote sit side by side on wide screens -->
+<div>
+<section id="quote">
+<h2>Quote and reading</h2>
+<blockquote>
+<p class="arabic" lang="ar" dir="rtl">لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ</p>
+<p>"Allah does not burden any soul beyond what it can bear. It will have the reward of what it has earned, and it will bear the consequence of what it has done."</p>
+<cite>Surah Al-Baqarah 2:286</cite>
+</blockquote>
+</section>
+</div>
+</main>
+<!-- Footer: ownership statement, contact, created/updated dates and accessibility options -->
+<footer>
+<p>Created and owned by <strong>Nur Farisha Eryna</strong> (2024267978). IMD318 Individual Project.</p>
+<p>&copy; 2026 Nur Farisha Eryna Binti Che Ahmad Zahari. All rights reserved. Content, photos and design on this website may not be copied or reused without permission.</p>
+<p>Contact: <a href="mailto:2024267978@student.uitm.edu.my">2024267978@student.uitm.edu.my</a> | Created: 30 November 2026 | Last updated: <span id="updated"></span></p>
+<p><a href="?text=1" id="textonly">Text-only view</a> &middot; <a href="#main">Back to top</a></p>
+<p>Accessibility tools: <a href="https://www.nvaccess.org/" target="_blank" rel="noopener">NVDA screen reader</a> | <a href="https://get.adobe.com/reader/" target="_blank" rel="noopener">Adobe Acrobat Reader</a> | <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">W3C accessibility guide</a></p>
+</footer>
+<!-- Shared script: clock, greeting, welcome notice, text-only mode -->
+<script src="js/main.js?v=6"></script>
+
+</body>
+</html>
