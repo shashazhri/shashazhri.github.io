@@ -16,5 +16,6 @@ Live site: https://shashazhri.github.io/ (repository name: shashazhri.github.io)
 
 **Challenges.** The hardest part was making every page look neat on both laptop and phone screens. Photos have different sizes, so I had to use grids, `max-width` and cropping so that nothing looked stretched. Tables were another challenge, because one extra cell shifts a whole row. I also had trouble with GitHub Pages at first: I uploaded a zip file by mistake, which GitHub cannot read, and I only learned that the repository name and the branch settings must be exactly right before the site goes live.
 
+
 **Lessons learned.** I learned that planning the folder structure first saves time, because links and image paths break easily when files are moved. I learned that semantic tags such as `header`, `nav`, `main` and `footer` make the code easier to read and fix. I also learned to test every link and image after each change instead of at the end, and to keep only what really belongs on a page, because a page with too many things feels crowded.
 
