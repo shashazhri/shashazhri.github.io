@@ -3,7 +3,7 @@ By Nur Farisha Eryna binti Che Ahmad Zahari (2024267978), IM110, UiTM Segamat, J
 
 A personal resume website made with HTML, CSS and JavaScript for the UiTM IMD318 Individual Project.
 
-Live site: https://shashazhri.github.io/ (repository name: shashazhri.github.io)
+Live site: https://shashazahari.github.io/ (repository name: shashazahari.github.io)
 
 ## Structure
 - `index.html` (Home), `biodata.html`, `experience.html`, `education.html`, `family.html`, `gallery.html`, `contact.html`, `sitemap.html`
