@@ -683,3 +683,33 @@ html[data-theme="dark"] footer{filter:invert(1) hue-rotate(180deg)}  /* footer i
 .text-size button:hover,.text-size button[aria-pressed="true"]{background:#fbe8a3;color:var(--ink)}
 @media (max-width:600px){.util-label{display:none}.utilbar{justify-content:flex-end}}
 html[data-theme="dark"] .utilbar{filter:invert(1) hue-rotate(180deg)}
+/* Mobile fixes: nothing may be wider than the screen */
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe,figure{max-width:100%}
+table{max-width:100%}
+td,th{overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:700px){
+  .bio-photo{max-width:100%;margin-left:auto;margin-right:auto}
+  table{font-size:.92rem}
+  th,td{padding:.45rem .5rem}
+}
+/* Phones: smaller floating buttons, two-column gallery */
+@media (max-width:600px){
+  .fab{width:40px;height:40px;font-size:1.05rem;bottom:12px;border-width:2px;opacity:.9}
+  .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .grid figure.wide{grid-column:1/-1}
+  .grid .grid-note{grid-column:1/-1}
+  .grid figure figcaption{font-size:.85rem}
+  .media-row{grid-template-columns:1fr}
+}
+/* Tables on phones: break at word edges, not mid-word */
+td,th{overflow-wrap:break-word;word-break:normal}
+td a{overflow-wrap:anywhere}
+.edu-table td:nth-child(1),.edu-table td:nth-child(3),.edu-table th:nth-child(1),.edu-table th:nth-child(3){white-space:nowrap}
+@media (max-width:700px){
+  .edu-table{table-layout:fixed;width:100%;font-size:.85rem}
+  .edu-table td:nth-child(1),.edu-table td:nth-child(3),.edu-table th:nth-child(1),.edu-table th:nth-child(3){white-space:normal}
+  .edu-table th:nth-child(1){width:21%}.edu-table th:nth-child(2){width:33%}.edu-table th:nth-child(3){width:19%}.edu-table th:nth-child(4){width:27%}
+  .edu-table th,.edu-table td{padding:.4rem .35rem}
+}
+@media (max-width:700px){.edu-table th:nth-child(1){width:25%}.edu-table th:nth-child(2){width:31%}.edu-table th:nth-child(3){width:18%}.edu-table th:nth-child(4){width:26%}.edu-table{font-size:.82rem}}
