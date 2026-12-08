@@ -713,3 +713,4 @@ td a{overflow-wrap:anywhere}
   .edu-table th,.edu-table td{padding:.4rem .35rem}
 }
 @media (max-width:700px){.edu-table th:nth-child(1){width:25%}.edu-table th:nth-child(2){width:31%}.edu-table th:nth-child(3){width:18%}.edu-table th:nth-child(4){width:26%}.edu-table{font-size:.82rem}}
+@media (max-width:700px){.map-intro{font-size:1.15rem;line-height:1.4;margin:.3rem 0 .6rem}.map-top{margin-bottom:1.4rem}}
